@@ -7,27 +7,26 @@ author_profile: true
 <!-- 
 0. Subsidencia Chile Central
 
-1. CHS/CHN Sentinel-1 tandem / Saocom velo 3D, 2027
-2. review svz. 2027
-3. Kilauea 2018
-4. Aniakchak FEM
-5. Review InSAR volc
+1. Review InSAR volc
+2. CHS/CHN Sentinel-1 tandem / Saocom velo 3D, 2027
+3. review svz. 2027
+4. Kilauea 2018
+5. Aniakchak FEM
 
-7. Flujo acoplado dike-reservor y oscilador amortiguado (Kilauea, sierra negra, bardarbunga, Segall, Roman)
-8. kilauea 2025, 1983, svartsengi como damped oscillator y relación con el estilo eruptivo
+6. Flujo acoplado dike-reservor y oscilador amortiguado (Kilauea, sierra negra, bardarbunga, Segall, Roman)
+7. kilauea 2025, 1983, svartsengi como damped oscillator y relación con el estilo eruptivo
 
-9. GIA Patagonia WD1/NISAR 
+8. GIA Patagonia WD1/NISAR 
+9. NISAR Magallanes cuando hayan 4 años de datos
 
 10. Creep Mojopampa (Pablo)
-11. Paretebueno (Pablo)
 
-12. Caulle FEM with NISAR and GNSS (Matias/Josefa): ALOS-2/4, SAOCOM-1, NISAR, ENVISAT_2ifg/RS2_1ifg fin erupción para fuente Yang (b invertido con FEM) y DEFVOLC, hacer bien ulos2uxuz. Usar ese model para FEM con el gps Uz.
-13. Hudson FEM L-band/DEM time series viscoelastic (Matias). Deglaciation-driven triggering of volcanic unrest — insights from Hudson volcano.
-14. Okmok FEM (Matias).  Modelar exponenciales  OKCE y ts VOL con FEM
-15. Sundhnukkur (Matias). CSK y S1, y SENG/HS02/SKSH Uz
-16. Nilahue TS (Alida)
-17. Caulle triggering Mauro
-18. micrograv ldm josefa
+11. Caulle FEM with NISAR and GNSS (Matias/Josefa): ALOS-2/4, SAOCOM-1, NISAR, ENVISAT_2ifg/RS2_1ifg fin erupción para fuente Yang (b invertido con FEM) y DEFVOLC.
+12. Hudson FEM L-band/DEM time series viscoelastic (Matias). Deglaciation-driven triggering of volcanic unrest — insights from Hudson volcano.
+13. Okmok FEM (Matias).  Modelar exponenciales  OKCE y ts VOL con FEM
+14. Sundhnukkur (Matias). CSK y S1, y SENG/HS02/SKSH Uz
+15. Nilahue TS (Alida)
+16. micrograv ldm josefa
 
 ALOS-2/NISAR Denali transicion entre intersismico y postsismico
 
