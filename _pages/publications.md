@@ -17,7 +17,7 @@ author_profile: true
 7. kilauea 2025, 1983, svartsengi como damped oscillator y relación con el estilo eruptivo
 
 8. GIA Patagonia WD1/NISAR 
-9. NISAR Magallanes cuando hayan 4 años de datos
+9. NISAR Magallanes, 2025-2029
 
 10. Creep Mojopampa (Pablo)
 
