@@ -25,9 +25,9 @@ author_profile: true
 11. Nilahue TS (Alida)
 12. Caulle FEM with NISAR and GNSS (Matias/Josefa): ALOS-2/4, SAOCOM-1, NISAR, ENVISAT_2ifg/RS2_1ifg fin erupción para fuente Yang (b invertido con FEM) y DEFVOLC.
 13. Hudson FEM L-band/DEM time series viscoelastic (Matias). Deglaciation-driven triggering of volcanic unrest — insights from Hudson volcano.
-14. Okmok FEM (Matias).  Modelar exponenciales  OKCE y ts VOL con FEM
-15. Sundhnukkur (Matias). CSK y S1, y SENG/HS02/SKSH Uz
-16. micrograv ldm josefa
+14. Okmok FEM (Matias).
+15. Sundhnukkur (Matias). CSK/S1/HS02 Uz
+16. LdM micrograv Josefa
 
 
 -->
